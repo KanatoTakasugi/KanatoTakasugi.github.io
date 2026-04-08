@@ -1,0 +1,1 @@
+# KanatoTakasugi.github.io
